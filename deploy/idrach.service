@@ -1,0 +1,16 @@
+[Unit]
+Description=iDRAC CVE-2018-1207 hunter
+After=network-online.target tor.service
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/opt/idrach-hunter
+Environment=IH_DATA=/var/lib/idrach
+ExecStart=/opt/idrach-hunter/.venv/bin/python -m idrach run
+Restart=always
+RestartSec=15
+User=idrach
+StateDirectory=idrach
+
+[Install]
+WantedBy=multi-user.target
