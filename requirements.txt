@@ -1,0 +1,6 @@
+aiohttp>=3.9
+aiosqlite>=0.19
+aiohttp-socks>=0.8
+beautifulsoup4>=4.12
+lxml>=5.0
+rich>=13.7
