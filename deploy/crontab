@@ -1,0 +1,3 @@
+# nightly deep sweep + feed refresh (verification TTL keeps it fresh between sweeps)
+15 3 * * *  cd /opt/idrach-hunter && .venv/bin/python -m idrach harvest
+*/10 * * * * cd /opt/idrach-hunter && .venv/bin/python -m idrach export
